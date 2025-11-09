@@ -14,7 +14,7 @@ This repository contains a collection of Python scripts designed to automate var
 git clone https://github.com/krishang-developers/monad-testnet.git
 ```
 ```sh
-cd Monad-testnet-bot
+cd monad-testnet
 ```
 2. **Install Dependencies:**
 - Open cmd or Shell, then run the command:
